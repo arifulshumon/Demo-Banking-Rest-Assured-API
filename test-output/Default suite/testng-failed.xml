@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Tests.LoginAPI">
+      <class name="Tests.CreatAccountAPI">
         <methods>
-          <include name="LoginTest"/>
+          <include name="createAccountTest"/>
         </methods>
-      </class> <!-- Tests.LoginAPI -->
+      </class> <!-- Tests.CreatAccountAPI -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
